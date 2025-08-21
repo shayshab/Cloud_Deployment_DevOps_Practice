@@ -1,0 +1,18 @@
+apiVersion: v2
+name: cloud-deployment
+description: A Helm chart for Cloud Deployment Application
+type: application
+version: 0.1.0
+appVersion: "1.0.0"
+keywords:
+  - cloud
+  - deployment
+  - kubernetes
+  - docker
+  - microservices
+home: https://github.com/your-org/cloud-deployment
+sources:
+  - https://github.com/your-org/cloud-deployment
+maintainers:
+  - name: Cloud Team
+    email: cloud-team@company.com
